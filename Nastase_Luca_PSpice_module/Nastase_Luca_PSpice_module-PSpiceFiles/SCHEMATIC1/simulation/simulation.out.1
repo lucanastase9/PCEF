@@ -1,0 +1,62 @@
+
+**** 11/19/26 10:15:53 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulation"  [ C:\Users\luca\Documents\Proiect CEF\Simulpare PSpice\Nastase_Luca_PSpice_module-PSpiceFiles\S
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "simulation.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\luca\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.AC DEC 10 0 1meg
+-----------$
+ERROR(ORPSIM-16103): Invalid value
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source NASTASE_LUCA_PSPICE_MODULE
+X_Rpot7         VOUT VOUT N29291 POT PARAMS: SET=0 VALUE=10k
+C_C2         0 N29537  10u  TC=0,0 
+C_C3         0 N29537  10u  TC=0,0 
+Q_Q1         N28943 VIN N29375 BC846B 
+X_D1         N29023 0 LED PARAMS: IS=1.7603e-027 RS=2  BV=5 IBV=10e-6         
+V_V3         VIN 0  AC 1
++SIN 0 10m 30k 0 0 0
+V_V1         +13V 0 13Vdc
+R_RE6         VOUT -13V  1.5k TC=0,0 
+R_Rrn8         N29291 N293370  220 TC=0,0 
+R_RC2         N28947 +13V  1k TC=0,0 
+V_V2         0 -13V 13Vdc
+Q_Q3         N29103 N28943 N28953 QBC856B/PLP 
+R_RE3         -13V N29375  4.7k TC=0,0 
+R_RC1         N28943 +13V  1k TC=0,0 
+R_Rout10         VOUT 0  800 TC=0,0 
+R_Rrn9         N293370 N29537  51 TC=0,0 
+C_C1         N28943 N29103  10p  TC=0,0 
+R_RC5         -13V N29103  6.8k TC=0,0 
+R_RE4         N28953 +13V  330 TC=0,0 
+R_Rled11         N29023 +13V  3.3k TC=0,0 
+Q_Q2         N28947 N29291 N29375 BC846B 
+Q_Q4         +13V N29103 VOUT BC817-25 
+
+**** RESUMING simulation.cir ****
+.END
+

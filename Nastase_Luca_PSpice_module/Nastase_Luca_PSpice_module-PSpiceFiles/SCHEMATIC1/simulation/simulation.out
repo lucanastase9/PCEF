@@ -1,0 +1,194 @@
+
+**** 11/20/26 00:27:04 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulation"  [ c:\users\luca\documents\proiect cef\simulpare pspice\nastase_luca_pspice_module-pspicefiles\s
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "simulation.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\Users\luca\AppData\Roaming\SPB_Data\cdssetup\OrCAD_PSpice\17.2.0\PSpice.ini file:
+.lib "nomd.lib" 
+
+*Analysis directives: 
+.TRAN  0 0.07m 0 
+.OPTIONS ADVCONV
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source NASTASE_LUCA_PSPICE_MODULE
+X_Rpot7         VOUT VOUT N29291 POT PARAMS: SET=1 VALUE=100k
+Q_Q1         N28943 N33380 N29375 BC846B 
+X_D1         N29023 0 LED PARAMS: IS=1.7603e-027 RS=2  BV=5 IBV=10e-6         
+V_V3         VIN 0  AC 0
++SIN 0 10m 30k 0 0 0
+V_V1         +13V 0 13Vdc
+R_RE6         VOUT -13V  1.5k TC=0,0 
+R_Rrn8         N29291 N293370  2.7k TC=0,0 
+R_RC2         N28947 +13V  1k TC=0,0 
+V_V2         0 -13V 13Vdc
+Q_Q3         N29103 N28943 N28953 QBC856B/PLP 
+R_RE3         -13V N29375  4.7k TC=0,0 
+R_RC1         N28943 +13V  1k TC=0,0 
+R_Rout10         VOUT 0  800 TC=0,0 
+C_C1         N28943 N29103  10p  TC=0,0 
+R_RC5         -13V N29103  6.8k TC=0,0 
+R_RE4         N28953 +13V  330 TC=0,0 
+R_Rled11         N29023 +13V  3.3k TC=0,0 
+Q_Q2         N28947 N29291 N29375 BC846B 
+Q_Q4         +13V N29103 VOUT BC817-25 
+C_C4         N29291 VOUT  47p  TC=0,0 
+C_C5         0 N293370  2.2u  TC=0,0 
+R_RE7         N33380 VIN  100k TC=0,0 
+C_C6         VIN N33380  4.7u  TC=0,0 
+
+**** RESUMING simulation.cir ****
+.END
+
+**** 11/20/26 00:27:04 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulation"  [ c:\users\luca\documents\proiect cef\simulpare pspice\nastase_luca_pspice_module-pspicefiles\s
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_D1.model201   
+          IS    1.760300E-27 
+           N    2            
+          BV    5            
+         IBV   10.000000E-06 
+          RS    2            
+
+
+**** 11/20/26 00:27:04 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulation"  [ c:\users\luca\documents\proiect cef\simulpare pspice\nastase_luca_pspice_module-pspicefiles\s
+
+
+ ****     BJT MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               BC846B          BC817-25        QBC856B/PLP     
+               NPN             NPN             PNP             
+       LEVEL    1               1               1            
+          IS    7.049000E-15   32.530000E-15   20.140000E-15 
+          BF  279.1           294.4           315.3          
+          NF    1               1                .9974       
+         VAF   62.37          100              39.15         
+         IKF     .2201           .8311           .079        
+         ISE   59.160000E-15  318.500000E-15    6.578000E-15 
+          NE    1.81            1.642           1.45         
+          BR    3.816           5.855           8.68         
+          NR    1               1                .9952       
+         VAR                                    9.5          
+         IKR    1.859            .1075           .09         
+         ISC   16.170000E-15  199.700000E-15   16.330000E-15 
+          NC    2.394           2.09            1.15         
+          NK     .6305           .5663                       
+         ISS    0               0               0            
+          RB                                   10            
+         RBM                                    5.000000E-06 
+         IRB                                    5.000000E-06 
+          RE    0               0                .663        
+          RC    1.508            .4196           .718        
+         CJE    9.485000E-12   71.140000E-12   11.350000E-12 
+         VJE     .5              .5              .7071       
+         MJE     .3333           .3333           .3808       
+         CJC    7.287000E-12   24.290000E-12    6.395000E-12 
+         VJC     .5              .5              .4951       
+         MJC     .3333           .3333           .44         
+        XCJC    1               1                .6288       
+         CJS    0               0               0            
+         VJS     .75             .75             .75         
+         MJS                                     .333        
+          FC                                     .9059       
+          TF  664.000000E-12  660.800000E-12  654.600000E-12 
+         XTF  147              88.29            5.387        
+         VTF   10              10               6.245        
+         ITF    4.664           2.569            .2108       
+          TR   10.000000E-09   10.000000E-09   55.000000E-09 
+         XTB    1.5             1.5                          
+          KF    0               0               0            
+          AF    1               1               1            
+          CN    2.42            2.42            2.2          
+           D     .87             .87             .52         
+
+
+**** 11/20/26 00:27:04 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulation"  [ c:\users\luca\documents\proiect cef\simulpare pspice\nastase_luca_pspice_module-pspicefiles\s
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(  VIN)    0.0000  ( +13V)   13.0000  ( -13V)  -13.0000  ( VOUT)    -.0432      
+
+(N28943)   11.6760 (N28947)   11.8000 (N28953)   12.3270 (N29023)    2.8934     
+
+(N29103)     .6341 (N29291)    -.4134 (N29375)   -1.0777 (N33380)    -.4106     
+
+(N293370)    -.4134                   
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V3        -4.106E-06
+    V_V1        -1.618E-02
+    V_V2        -1.318E-02
+
+    TOTAL POWER DISSIPATION   3.82E-01  WATTS
+
+
+
+          JOB CONCLUDED
+
+**** 11/20/26 00:27:04 ******* PSpice Lite (March 2016) ******* ID# 10813 ****
+
+ ** Profile: "SCHEMATIC1-simulation"  [ c:\users\luca\documents\proiect cef\simulpare pspice\nastase_luca_pspice_module-pspicefiles\s
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =         .08
+

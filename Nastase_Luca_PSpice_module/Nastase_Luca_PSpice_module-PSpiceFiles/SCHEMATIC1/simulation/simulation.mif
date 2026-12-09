@@ -1,0 +1,5 @@
+ lib=C:\Cadence\SPB_17.2\tools\PSpice\Library\ebipolar.lib, offset=20762, size=367
+ lib=C:\Cadence\SPB_17.2\tools\PSpice\Library\ebipolar.lib, offset=18520, size=371
+ lib=C:\Cadence\SPB_17.2\tools\PSpice\Library\phil_bjt.lib, offset=57132, size=635
+ lib=C:\Cadence\SPB_17.2\tools\PSpice\Library\breakout.lib, offset=9201, size=133
+ lib=C:\Cadence\SPB_17.2\tools\PSpice\Library\PSpiceModelApps.lib, offset=125, size=215

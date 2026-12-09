@@ -1,0 +1,25 @@
+* source NASTASE_LUCA_PSPICE_MODULE
+X_Rpot7         VOUT VOUT N29291 POT PARAMS: SET=1 VALUE=100k
+Q_Q1         N28943 N33380 N29375 BC846B 
+X_D1         N29023 0 LED PARAMS: IS=1.7603e-027 RS=2  BV=5 IBV=10e-6         
+V_V3         VIN 0  AC 0
++SIN 0 10m 30k 0 0 0
+V_V1         +13V 0 13Vdc
+R_RE6         VOUT -13V  1.5k TC=0,0 
+R_Rrn8         N29291 N293370  2.7k TC=0,0 
+R_RC2         N28947 +13V  1k TC=0,0 
+V_V2         0 -13V 13Vdc
+Q_Q3         N29103 N28943 N28953 QBC856B/PLP 
+R_RE3         -13V N29375  4.7k TC=0,0 
+R_RC1         N28943 +13V  1k TC=0,0 
+R_Rout10         VOUT 0  800 TC=0,0 
+C_C1         N28943 N29103  10p  TC=0,0 
+R_RC5         -13V N29103  6.8k TC=0,0 
+R_RE4         N28953 +13V  330 TC=0,0 
+R_Rled11         N29023 +13V  3.3k TC=0,0 
+Q_Q2         N28947 N29291 N29375 BC846B 
+Q_Q4         +13V N29103 VOUT BC817-25 
+C_C4         N29291 VOUT  47p  TC=0,0 
+C_C5         0 N293370  2.2u  TC=0,0 
+R_RE7         N33380 VIN  100k TC=0,0 
+C_C6         VIN N33380  4.7u  TC=0,0 
